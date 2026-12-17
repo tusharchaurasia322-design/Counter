@@ -1,0 +1,6 @@
+{
+  "name": "CountLens",
+  "description": "Count objects and differentiate categories, variants, and traits from any photo with interactive spatial markers.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
